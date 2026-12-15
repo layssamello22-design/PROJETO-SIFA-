@@ -1,0 +1,279 @@
+/* Estilo aplicado às páginas do SIFA com base no CSS de referência. */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333333;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* Cabeçalho */
+.cabecalho-login,
+.cabecalho-painel {
+    background-color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #cccccc;
+}
+
+.cabecalho-login .logo,
+.cabecalho-painel .logo {
+    color: #6f42c1;
+    margin: 0 0 8px;
+}
+
+.cabecalho-login p,
+.cabecalho-painel p {
+    margin: 0;
+}
+
+/* Login */
+.conteudo-login {
+    min-height: calc(100vh - 170px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card-login {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+.card-login h2 {
+    margin-top: 0;
+    color: #6f42c1;
+    text-align: center;
+}
+
+.card-login > p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 0;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-family: Verdana, sans-serif;
+}
+
+input:focus {
+    border-color: #0056b3;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 86, 179, 0.3);
+}
+
+.opcoes-login {
+    text-align: right;
+    margin: 10px 0 20px;
+}
+
+a {
+    color: #6f42c1;
+}
+
+#btn-acessar {
+    width: 100%;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Verdana, sans-serif;
+    cursor: pointer;
+    background-color: #28a745;
+    color: #ffffff;
+}
+
+#btn-acessar:hover {
+    background-color: #218838;
+}
+
+/* Estrutura das páginas internas */
+.estrutura-painel {
+    display: flex;
+    min-height: calc(100vh - 170px);
+}
+
+.menu-lateral {
+    width: 240px;
+    flex-shrink: 0;
+    background-color: #ffffff;
+    border-right: 1px solid #cccccc;
+    padding: 25px 20px;
+}
+
+.menu-lateral h2 {
+    color: #6f42c1;
+    margin-top: 0;
+}
+
+.lista-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-menu li {
+    margin-bottom: 8px;
+}
+
+.link-menu {
+    display: block;
+    padding: 10px;
+    color: #333333;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.link-menu:hover,
+.link-menu.ativo {
+    background-color: #f4f7f6;
+    color: #6f42c1;
+}
+
+.opcoes-menu {
+    margin-top: 30px;
+    border-top: 1px solid #cccccc;
+    padding-top: 15px;
+}
+
+.conteudo-painel {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+.conteudo-painel h2 {
+    color: #6f42c1;
+}
+
+/* Área de boas-vindas e informações */
+.boas-vindas,
+.secao-acessos,
+.secao-resumo,
+.cabecalho-secao,
+.card-acesso,
+.card-comunicado {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.boas-vindas h2,
+.cabecalho-secao h2 {
+    margin-top: 0;
+}
+
+.grade-acessos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.card-acesso {
+    margin-bottom: 0;
+}
+
+.card-acesso h3,
+.card-comunicado h3 {
+    color: #6f42c1;
+    margin-top: 0;
+}
+
+.card-acesso a,
+.secao-resumo a {
+    display: inline-block;
+    margin-top: 8px;
+}
+
+/* Comunicados */
+.lista-comunicados {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card-comunicado {
+    margin-bottom: 0;
+}
+
+.data-comunicado,
+.autor-comunicado {
+    font-size: 13px;
+    color: #333333;
+}
+
+.autor-comunicado {
+    border-top: 1px solid #cccccc;
+    padding-top: 12px;
+    margin-bottom: 0;
+}
+
+/* Rodapé */
+.rodape-login,
+.rodape-painel {
+    background-color: #ffffff;
+    border-top: 1px solid #cccccc;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
+
+.rodape-login p,
+.rodape-painel p {
+    margin: 0;
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 700px) {
+    .estrutura-painel {
+        flex-direction: column;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #cccccc;
+    }
+
+    .lista-menu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grade-acessos {
+        grid-template-columns: 1fr;
+    }
+
+    .conteudo-painel {
+        padding: 20px;
+    }
+}
